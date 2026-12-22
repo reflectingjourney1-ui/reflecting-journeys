@@ -197,6 +197,12 @@
           if (v != null) setHTML(el, md(v));
         });
 
+        // Editable bullet lists: [data-cms-list="home.who_list"] -> one <li> per entry
+        doc.querySelectorAll('[data-cms-list]').forEach(function (el) {
+          var v = get(el.getAttribute('data-cms-list'));
+          if (Array.isArray(v) && v.length) setHTML(el, v.map(function (t) { return '<li>' + md(t) + '</li>'; }).join(''));
+        });
+
         // Editable images: [data-cms-img="images.home.hero"] -> sets the <img> src
         doc.querySelectorAll('[data-cms-img]').forEach(function (el) {
           var v = get(el.getAttribute('data-cms-img'));

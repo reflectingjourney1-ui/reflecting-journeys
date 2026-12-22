@@ -1,9 +1,23 @@
 {
   "home": {
     "hero_eyebrow": "ENERGY THERAPY (Coaching · Human Design · Reiki)",
-    "hero_lead": "*I SEE YOU* - Welcome to a sanctuary where you are deeply seen and heard—a place to make sense of what you feel, rest into clarity and peace, and give yourself permission to dream big as life unfolds in its own quiet magic.",
-    "meet_p1": "Reflecting Journeys is born from more than twenty years of global experience — as a coach, entrepreneur, consultant and humanitarian worker across projects in psychosocial support, education, peacebuilding and conflict resolution.",
-    "meet_p2": "Originally from Italy and now anchored in Beirut, Laura weaves together Western education and Eastern philosophy into one integrative practice. As a **Reflector** in Human Design — the rarest type, just 1% of people — she becomes your mirror, reflecting your own energy back to you with clarity and compassion.",
-    "why_p1": "Energy therapy helps you reconnect with yourself beneath stress, conditioning, emotional overwhelm, survival mode and self-protective patterns."
+    "hero_lead": "*I SEE YOU*\nWelcome to a sanctuary where you are deeply seen and heard. A place to make sense of what you feel, rest into clarity and peace, and give yourself permission to dream big as life unfolds in its own quiet magic.",
+    "meet_p1": "Reflecting Journeys is born from a personal introspective journey, global sampling across over 100 countries, humanitarian work, and multicultural studies — woven into a practice that bridges Western insight and Eastern philosophy into a clear framework for body-mind energy work.",
+    "meet_p2": "Originally from Italy and now anchored in Lebanon, I bring energy therapy, intuitive coaching, Human Design, and Reiki together into one cohesive practice.",
+    "why_p1": "Energy therapy helps you reconnect with yourself beneath stress, conditioning, emotional overwhelm, survival mode and self-protective patterns.",
+    "meet_p3": "As a Reflector, I don’t bring my own energy into the room, but I hold a clear mirror, so you can feel truly seen just as you are, without having to explain or shrink yourself.",
+    "who_intro": "You don’t have to explain your life history and why you feel so much with me. I already understand, because I have walked that path myself.",
+    "who_label": "This space is calling you in if:",
+    "who_list": [
+      "**You feel inexplicably tired even when you’re “doing everything right” on paper** — sensing a quiet internal shift as old ways no longer fit, often from living out of alignment with your Human Design during a broader collective energetic change.",
+      "**You feel like you’ve been living someone else’s life** — realizing that the routines, goals, and environments that once worked suddenly feel heavy and hollow, and welcoming a fresh perspective to see beyond old conditioning.",
+      "**You are a sensitive soul, an outcast, or a neurodivergent mind** — spending a lifetime trying to fit into a world not built for your nervous system, absorbing everyone else’s moods without knowing where they end and you begin, and wondering how to honor your nature without burning out.",
+      "**You are navigating a major life transition or identity shift** — moving through a career pivot, relocation, or season of grief where old anchors have dissolved, and remembering who you truly are beneath it all.",
+      "**You’re an overthinker, truth-seeker, or humanitarian at heart** — loving deep analysis yet quietly sensing that something feels “off” in the systems around you, and wanting a clear mirror to help you step into genuine alignment.",
+      "**You are a cycle-breaker or survivor of heavy family dynamics** — untangling old conditioning, guilt, and people-pleasing patterns so you can claim your own peace and self-sovereignty.",
+      "**You are a spiritual or wellness seeker** — looking for an integrative body-mind-energy framework that honors how your perception actually works rather than forcing you into a rigid structure.",
+      "**You are a parent trying to understand a child who feels wonderfully different** — wanting to decode their unique energy and give them the safe harbor you wish you had.",
+      "**You are a couple, a group, or an organization ready to look beneath surface friction** — understanding each other’s unseen energy mechanisms and building a healthier, more harmonious way of moving together."
+    ]
   }
 }

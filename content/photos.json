@@ -1,16 +1,21 @@
 {
   "images": {
     "home": {
-      "hero": "images/uploads/whatsapp-image-2026-11-29-at-15.55.20.jpeg",
-      "meet": "images/uploads/reflecting-journeys-in-olive-and-amber-16.png"
+      "hero": "images/uploads/laura-leaves-smiling.webp",
+      "meet": "images/uploads/laura-raising-leaf.webp",
+      "who": "images/uploads/snails-in-hand.webp"
     },
     "services": {
-      "coaching": "images/uploads/reflecting-journey-in-sage-and-amber-12.png",
-      "human_design": "images/uploads/reflections-in-olive-and-amber-9.png",
-      "reiki": "images/uploads/img_3445.jpeg"
+      "coaching": "images/uploads/laura-autumn-forest.webp",
+      "human_design": "images/uploads/laura-among-trees.webp",
+      "reiki": "images/uploads/laura-giving-reiki.webp"
     },
     "about": {
-      "main": "images/uploads/laura-nature.jpg"
+      "main": "images/uploads/laura-looking-out.webp",
+      "story1": "images/uploads/laura-by-the-sea.webp",
+      "story2": "images/uploads/snail-in-leaf.webp",
+      "mirror": "images/uploads/hand-in-stream.webp",
+      "purpose": "images/uploads/sand-through-hand.webp"
     }
   }
 }

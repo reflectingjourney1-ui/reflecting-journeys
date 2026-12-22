@@ -82,19 +82,37 @@ collections:
                 name: hero_eyebrow
                 widget: string
                 hint: The small capital letters at the very top, e.g. Coaching · Human Design · Reiki
-              - label: Short line under the big title
+              - label: Welcome text under the big title
                 name: hero_lead
-                widget: string
-                hint: 'The gold line above the button. Keep the stars around it, like *I See You*, so it stays in gold italics.'
+                widget: text
+                hint: Keep the stars around *I SEE YOU* so it stays in gold italics. Press Enter to start a new line.
               - label: Meet Laura — first paragraph
                 name: meet_p1
                 widget: text
               - label: Meet Laura — second paragraph
                 name: meet_p2
                 widget: text
+              - label: Meet Laura — third paragraph
+                name: meet_p3
+                widget: text
               - label: “Why this approach” paragraph
                 name: why_p1
                 widget: text
+              - label: “Who Is This Space For” — opening text
+                name: who_intro
+                widget: text
+              - label: “Who Is This Space For” — line above the list
+                name: who_label
+                widget: string
+              - label: “Who Is This Space For” — the list
+                name: who_list
+                widget: list
+                label_singular: point
+                hint: Put **two stars** around the part you want in bold. Drag to change the order.
+                field:
+                  label: Text
+                  name: item
+                  widget: text
   - name: services
     label: 🧭 Services descriptions
     description: Change the words or photos, then click "Publish" at the top and choose "Publish now". The website updates by itself in about a minute.
@@ -140,11 +158,17 @@ collections:
           - label: About page texts
             name: about
             widget: object
-            hint: 'Tip: put **two stars** around words for bold.'
+            hint: 'Tip: put *one star* around words for italics, or **two stars** for bold.'
             fields:
               - label: Sentence under your name
                 name: lead
                 widget: text
+              - label: Big quote
+                name: quote
+                widget: text
+              - label: Line under the quote
+                name: quote_note
+                widget: string
               - label: Your story — paragraph 1
                 name: story_p1
                 widget: text
@@ -156,6 +180,48 @@ collections:
                 widget: text
               - label: Your story — paragraph 4
                 name: story_p4
+                widget: text
+              - label: Your story — paragraph 5
+                name: story_p5
+                widget: text
+              - label: Your story — paragraph 6
+                name: story_p6
+                widget: text
+              - label: Your story — paragraph 7
+                name: story_p7
+                widget: text
+              - label: Natural Mirror & Clean Vessel — paragraph 1
+                name: mirror_p1
+                widget: text
+              - label: Natural Mirror & Clean Vessel — paragraph 2
+                name: mirror_p2
+                widget: text
+              - label: Natural Mirror & Clean Vessel — paragraph 3
+                name: mirror_p3
+                widget: text
+              - label: Natural Mirror & Clean Vessel — paragraph 4
+                name: mirror_p4
+                widget: text
+              - label: The Deeper Purpose — opening line
+                name: purpose_lead
+                widget: text
+              - label: The Deeper Purpose — main paragraph
+                name: purpose_p1
+                widget: text
+              - label: The Deeper Purpose — line above the list
+                name: purpose_p2
+                widget: text
+              - label: The Deeper Purpose — the list
+                name: purpose_list
+                widget: list
+                label_singular: point
+                hint: Put **two stars** around the part you want in bold.
+                field:
+                  label: Text
+                  name: item
+                  widget: text
+              - label: The Deeper Purpose — closing line
+                name: purpose_close
                 widget: text
   - name: testimonials
     label: 💬 Testimonials
@@ -240,6 +306,11 @@ collections:
                     widget: image
                     required: false
                     choose_url: false
+                  - label: “Who Is This Space For” photo
+                    name: who
+                    widget: image
+                    required: false
+                    choose_url: false
               - label: Service pages
                 name: services
                 widget: object
@@ -263,8 +334,28 @@ collections:
                 name: about
                 widget: object
                 fields:
-                  - label: Main photo
+                  - label: Main photo at the top
                     name: main
+                    widget: image
+                    required: false
+                    choose_url: false
+                  - label: Your story — first photo
+                    name: story1
+                    widget: image
+                    required: false
+                    choose_url: false
+                  - label: Your story — second photo
+                    name: story2
+                    widget: image
+                    required: false
+                    choose_url: false
+                  - label: Natural Mirror & Clean Vessel photo
+                    name: mirror
+                    widget: image
+                    required: false
+                    choose_url: false
+                  - label: The Deeper Purpose photo
+                    name: purpose
                     widget: image
                     required: false
                     choose_url: false
